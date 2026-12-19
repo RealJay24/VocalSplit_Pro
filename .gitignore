@@ -1,0 +1,8 @@
+.venv/
+.pip_cache/
+models/
+output/
+__pycache__/
+*.pyc
+*.wav
+*.mp3
