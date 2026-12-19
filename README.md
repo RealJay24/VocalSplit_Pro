@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🎵 VocalSplit Pro
+# 🎵 VocalSplit Free
 
 **One-Click AI Vocal & Music Separator for Windows**
 
@@ -44,10 +44,16 @@
    - Drag & drop your audio or video file and click **`Separate Vocals & Music`**.
    - Find your separated files inside the **`output`** folder.
 
-## 📊 Built With
+## 🌐 Follow Me
 
-[https://img.shields.io/badge/Python-89.1%25-3776AB?style=for-the-badge&logo=python&logoColor=white]
-[https://img.shields.io/badge/Batchfile-10.9%25-4EAA25?style=for-the-badge&logo=windowsterminal&logoColor=white]
+<p>
+  <a href="https://www.youtube.com/@Jaydevgaming04_">
+    <img src="https://img.shields.io/badge/YouTube-Subscribe-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" />
+  </a>
+  <a href="https://www.instagram.com/jaydev04_">
+    <img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+  </a>
+</p>
 
 ## 📄 License
 
